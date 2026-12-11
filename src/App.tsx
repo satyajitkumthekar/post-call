@@ -1,6 +1,9 @@
 import Home from './pages/Home';
+import LastPieceDoc from './pages/LastPieceDoc';
 
-// The site is a single page: every address shows the homepage.
+// Two pages: the full Last Piece doc at /the-last-piece, and the homepage at every other address.
 export default function App() {
+  const path = window.location.pathname.replace(/\/+$/, '');
+  if (path === '/the-last-piece') return <LastPieceDoc />;
   return <Home />;
 }

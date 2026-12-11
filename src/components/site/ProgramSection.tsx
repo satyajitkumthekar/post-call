@@ -1,5 +1,5 @@
 import { LINKS } from './links';
-import { Container, Eyebrow } from './ui';
+import { ArrowIcon, Container, Eyebrow } from './ui';
 
 // The Last Piece, in the words of the offer doc. Each part is one heading and one block of text:
 // the client's voice, what changes, and where it lands.
@@ -102,6 +102,19 @@ export default function ProgramSection() {
               </div>
             </article>
           ))}
+        </div>
+
+        <div className="mt-14 border-t border-paper/15 pt-8">
+          <p className="mb-5 max-w-[48ch] leading-[1.72] text-paper-soft">
+            Want the whole picture? The full doc covers the backstory, what you get inside the program and who it&rsquo;s for.
+          </p>
+          <a
+            href="/the-last-piece"
+            className="inline-flex items-center gap-2 rounded-full bg-volt px-6 py-3 font-display text-sm font-semibold text-ink transition-colors hover:bg-volt-hi focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-paper"
+          >
+            Read the full Last Piece doc
+            <ArrowIcon />
+          </a>
         </div>
       </Container>
     </section>

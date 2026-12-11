@@ -1,11 +1,12 @@
 import { Container } from './ui';
 
-export default function SiteHeader() {
+// homeHref: where the logo goes. On the homepage it jumps to the top; on other pages it opens the homepage.
+export default function SiteHeader({ homeHref = '#top' }: { homeHref?: string }) {
   return (
     <header className="sticky top-0 z-30 border-b border-line bg-canvas/95 backdrop-blur-md">
       <Container className="flex min-h-[60px] items-center justify-between gap-4 py-3">
         <a
-          href="#top"
+          href={homeHref}
           className="flex min-w-0 items-center gap-3 rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
         >
           <span className="grid h-[26px] w-[26px] flex-none place-items-center rounded-lg bg-ink" aria-hidden="true">
