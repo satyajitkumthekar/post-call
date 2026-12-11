@@ -30,15 +30,13 @@ const whatYouGet: [string, string][] = [
   ['An onboarding call with me.', 'We map out your exact goals and your vision, and chart your roadmap around the obstacles we can see coming.'],
   ['Your training.', 'It is built for your goals on the Superhuman training system.'],
   ['Technique reviews every two weeks.', 'You get a call and a review of your technique, tempo and execution.'],
-  ['Weekly strength tracking.', 'Your habits development coach tracks your strength every week and guides your progressions.'],
-  ['The Superhuman Tracker.', 'It is our own app, built in house to build your food awareness.'],
+  ['Weekly strength tracking.', 'I track your strength every week and guide your progressions.'],
+  ['The Superhuman app.', 'A custom app designed for the program, built in house to build your food awareness.'],
   ['Personal cookbooks.', 'You get these if you need them.'],
   [
-    'A private group with your team.',
-    'Your habits development coach works with you day to day on your training and nutrition habits. I’m in the group as your program architect, designing your program and overseeing your progress. You have unlimited access to the group.',
+    'A private chat with me.',
+    'It is just you and me. I work with you day to day on your training and nutrition habits, design your program and oversee your progress. You have unlimited access to the chat.',
   ],
-  ['A community.', 'You join like minded people who are on the same journey.'],
-  ['Weekly group calls with me.', 'Every week we go deeper into understanding your nervous system.'],
 ];
 
 const forYouIf = [
