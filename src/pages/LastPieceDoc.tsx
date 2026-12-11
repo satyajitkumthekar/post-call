@@ -31,7 +31,7 @@ const whatYouGet: [string, string][] = [
   ['Your training.', 'It is built for your goals on the Superhuman training system.'],
   ['Technique reviews every two weeks.', 'You get a call and a review of your technique, tempo and execution.'],
   [
-    'Calls with me every two weeks.',
+    'Calls with me every two weeks, and more when you need them.',
     'You go through a structured process that takes you deeper into understanding your nervous system, step by step.',
   ],
   ['Weekly strength tracking.', 'I track your strength every week and guide your progressions.'],
