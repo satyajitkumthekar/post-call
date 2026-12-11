@@ -106,7 +106,7 @@ export default function ProgramSection() {
 
         <div className="mt-14 border-t border-paper/15 pt-8">
           <p className="mb-5 max-w-[48ch] leading-[1.72] text-paper-soft">
-            Want the whole picture? The full doc covers the backstory, what you get inside the program and who it&rsquo;s for.
+            Want the whole picture? The full doc covers the backstory, how the program works and who it&rsquo;s for.
           </p>
           <a
             href="/the-last-piece"

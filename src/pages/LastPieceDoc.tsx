@@ -4,7 +4,8 @@ import SiteHeader from '../components/site/SiteHeader';
 import { LINKS } from '../components/site/links';
 import { ArrowIcon, Container, Eyebrow } from '../components/site/ui';
 
-// The full Last Piece offer doc, word for word, at superhumanlab.fit/the-last-piece.
+// The Last Piece offer doc at superhumanlab.fit/the-last-piece, in Satya's words. Left out on purpose:
+// the "What do I get?" list (it dilutes the offer) and the "DM me on Instagram" step (visitors have already booked a call).
 // The homepage's program section links here with "Read the full doc".
 
 const backstory = [
@@ -24,23 +25,6 @@ const backstory = [
   'I carry a lot of guilt and shame around my body.',
   'I feel the pressure of running out of time, and I’m losing my best years.',
   'I don’t feel comfortable in my own skin, and there’s a sense of ease missing from my life.',
-];
-
-const whatYouGet: [string, string][] = [
-  ['An onboarding call with me.', 'We map out your exact goals and your vision, and chart your roadmap around the obstacles we can see coming.'],
-  ['Your training.', 'It is built for your goals on the Superhuman training system.'],
-  ['Technique reviews every two weeks.', 'You get a call and a review of your technique, tempo and execution.'],
-  [
-    'Calls with me every two weeks, and more when you need them.',
-    'You go through a structured process that takes you deeper into understanding your nervous system, step by step.',
-  ],
-  ['Weekly strength tracking.', 'I track your strength every week and guide your progressions.'],
-  ['The Superhuman app.', 'A custom app designed for the program, built in house to build your food awareness.'],
-  ['Personal cookbooks.', 'You get these if you need them.'],
-  [
-    'A private chat with me.',
-    'It is just you and me. I work with you day to day on your training and nutrition habits, design your program and oversee your progress. You have unlimited access to the chat.',
-  ],
 ];
 
 const forYouIf = [
@@ -295,17 +279,6 @@ export default function LastPieceDoc() {
                   </div>
                 ))}
               </div>
-              <P>Here’s what that looks like.</P>
-
-              <H2>What do I get?</H2>
-              <P>Here is everything inside The Last Piece.</P>
-              <Bullets
-                items={whatYouGet.map(([title, text]) => (
-                  <>
-                    <b className="font-display font-semibold text-ink">{title}</b> {text}
-                  </>
-                ))}
-              />
 
               <H2>Will this work for me?</H2>
               <P>I don’t hand you a method. Most people follow rigid, arbitrary methods that were built for someone else’s life.</P>
@@ -330,9 +303,7 @@ export default function LastPieceDoc() {
               <P>We’ve covered a lot, so here’s the short version. This is for you if all of these are true.</P>
               <Bullets items={forYouIf} />
               <h3 className="mt-6 font-display text-[1.3rem] font-semibold tracking-[-0.015em] text-ink">How to get started</h3>
-              <P>
-                DM me SUPERHUMAN on Instagram: <InstagramLink /> and let’s see if we are a good fit to work together.
-              </P>
+              <P>You’ve already booked your call. That’s where we’ll see if we are a good fit to work together.</P>
 
               <div className="mt-8 grid gap-2 border-t border-line pt-8 italic">
                 <P>You don’t have to manage these problems for the rest of your life.</P>
