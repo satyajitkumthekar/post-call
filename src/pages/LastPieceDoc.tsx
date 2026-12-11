@@ -30,6 +30,10 @@ const whatYouGet: [string, string][] = [
   ['An onboarding call with me.', 'We map out your exact goals and your vision, and chart your roadmap around the obstacles we can see coming.'],
   ['Your training.', 'It is built for your goals on the Superhuman training system.'],
   ['Technique reviews every two weeks.', 'You get a call and a review of your technique, tempo and execution.'],
+  [
+    'Calls with me every two weeks.',
+    'You go through a structured process that takes you deeper into understanding your nervous system, step by step.',
+  ],
   ['Weekly strength tracking.', 'I track your strength every week and guide your progressions.'],
   ['The Superhuman app.', 'A custom app designed for the program, built in house to build your food awareness.'],
   ['Personal cookbooks.', 'You get these if you need them.'],
